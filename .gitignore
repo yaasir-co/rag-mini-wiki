@@ -1,0 +1,20 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets & environment variables (keeps your API key private)
+.env
+.env.*
+!.env.example
+
+# Python cache & local evaluation outputs
+__pycache__/
+*.py[cod]
+.pytest_cache/
+ragas_eval_results.csv
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
